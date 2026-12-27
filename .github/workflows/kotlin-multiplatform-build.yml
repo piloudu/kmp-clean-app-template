@@ -7,7 +7,7 @@ jobs:
   build:
     runs-on: macos-latest
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v7
 
       # Setup Kotlin and tools
       - name: Set up JDK
@@ -40,6 +40,6 @@ jobs:
 
       # Fail the workflow if any step fails
       - name: Fail on build failure
-        uses: actions/checkout@v3
+        uses: actions/checkout@v7
         with:
           fail-on-errors: true
